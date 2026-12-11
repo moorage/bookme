@@ -46,13 +46,13 @@
     },
     {
       "path" : "public/availability/slots.json",
-      "sha256" : "1e5b78498bae2023cac48e26e584f0d883e1f84478855e75a1eabc31c4df319d"
+      "sha256" : "372aadc86e53914d5b474108831d48e7af90e1fd13a370f0c8604ffcba647da4"
     },
     {
       "path" : "public/site-config.json",
       "sha256" : "6a0641e31bab78f3e4c37fe47570f556c25093217452d646a829c4494c0b6e53"
     }
   ],
-  "fingerprint" : "f619c1db15c319648ca34ef7e3b23bc35fd878c0bc3ca89f1e5e7523157db8df",
+  "fingerprint" : "f73b4c3feff28957d9d047852a90e9257de89de59105821adf002447fb18cf56",
   "version" : 1
 }
